@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+    <defs>
+      <linearGradient id="dlbg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#042f2e"/>
+        <stop offset="50%" stop-color="#0f172a"/>
+        <stop offset="100%" stop-color="#111827"/>
+      </linearGradient>
+      <linearGradient id="goldbar" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#059669"/>
+        <stop offset="50%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#047857"/>
+      </linearGradient>
+    </defs>
+    
+    <!-- Outer Card -->
+    <rect width="640" height="400" rx="16" fill="url(#dlbg)" stroke="#065f46" stroke-width="2"/>
+    
+    <!-- Header Band -->
+    <rect x="20" y="20" width="600" height="56" rx="8" fill="#064e3b" stroke="#059669"/>
+    <circle cx="50" cy="48" r="16" fill="#047857"/>
+    <text x="50" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">TG</text>
+    <text x="80" y="42" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#a7f3d0" letter-spacing="1.5">GOVERNMENT OF TELANGANA</text>
+    <text x="80" y="60" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#6ee7b7" letter-spacing="2">TRANSPORT DEPARTMENT • DRIVING LICENCE</text>
+    <rect x="480" y="32" width="130" height="32" rx="6" fill="#022c22" stroke="#10b981" stroke-width="1"/>
+    <text x="545" y="52" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#34d399" text-anchor="middle">OFFICIAL REFERENCE</text>
+    
+    <!-- Left Photo & Chip -->
+    <rect x="36" y="94" width="136" height="170" rx="8" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+    <!-- Photo Avatar Silhouette -->
+    <rect x="44" y="102" width="120" height="154" rx="6" fill="#1e293b"/>
+    <circle cx="104" cy="150" r="32" fill="#047857"/>
+    <path d="M 56 235 C 56 195 152 195 152 235 Z" fill="#064e3b"/>
+    <rect x="44" y="228" width="120" height="28" fill="#022c22" opacity="0.9"/>
+    <text x="104" y="246" font-family="monospace" font-size="8.5" fill="#6ee7b7" text-anchor="middle" font-weight="bold">PHOTO PRESENT</text>
+
+    <!-- Smart Chip Icon -->
+    <rect x="36" y="280" width="50" height="40" rx="4" fill="#eab308" stroke="#ca8a04"/>
+    <rect x="44" y="286" width="34" height="28" rx="2" fill="none" stroke="#713f12" stroke-width="1.5"/>
+    <line x1="61" y1="286" x2="61" y2="314" stroke="#713f12" stroke-width="1.5"/>
+    
+    <!-- State Authority Stamp -->
+    <rect x="100" y="280" width="72" height="40" rx="4" fill="#064e3b" stroke="#059669"/>
+    <text x="136" y="298" font-family="system-ui, sans-serif" font-size="8" font-weight="bold" fill="#a7f3d0" text-anchor="middle">RTA UPPAL</text>
+    <text x="136" y="310" font-family="system-ui, sans-serif" font-size="7" fill="#6ee7b7" text-anchor="middle">HYDERABAD</text>
+
+    <!-- Fields Grid with Masked PII -->
+    <g transform="translate(195, 94)" font-family="system-ui, sans-serif">
+      <!-- Row 1: DL Number (Masked) -->
+      <text x="0" y="10" font-size="8.5" fill="#6ee7b7" font-weight="bold" letter-spacing="1">LICENCE NUMBER (DL NO.)</text>
+      <rect x="0" y="16" width="220" height="24" rx="4" fill="#0f172a" stroke="#334155"/>
+      <text x="10" y="32" font-size="12" fill="#94a3b8" font-family="monospace" font-weight="bold">[MASKED — PROTECTED PII]</text>
+      
+      <!-- Row 2: Name (Masked) -->
+      <text x="0" y="58" font-size="8.5" fill="#6ee7b7" font-weight="bold" letter-spacing="1">HOLDER NAME</text>
+      <rect x="0" y="64" width="280" height="24" rx="4" fill="#0f172a" stroke="#334155"/>
+      <text x="10" y="80" font-size="12" fill="#94a3b8" font-family="monospace" font-weight="bold">[REAL HOLDER — MASKED]</text>
+      
+      <!-- Row 3: Address (Masked) -->
+      <text x="0" y="106" font-size="8.5" fill="#6ee7b7" font-weight="bold" letter-spacing="1">REGISTERED ADDRESS</text>
+      <rect x="0" y="112" width="380" height="24" rx="4" fill="#0f172a" stroke="#334155"/>
+      <text x="10" y="128" font-size="11" fill="#94a3b8" font-family="monospace" font-weight="bold">[REAL ADDRESS — MASKED BY PRIVACY PROTOCOL]</text>
+      
+      <!-- Row 4: Authority & Dates -->
+      <text x="0" y="154" font-size="8.5" fill="#6ee7b7" font-weight="bold" letter-spacing="1">ISSUED ON</text>
+      <text x="0" y="170" font-size="12" fill="#f1f5f9" font-family="monospace" font-weight="bold">16/10/2019</text>
+      
+      <text x="130" y="154" font-size="8.5" fill="#6ee7b7" font-weight="bold" letter-spacing="1">ISSUING AUTHORITY</text>
+      <text x="130" y="170" font-size="12" fill="#34d399" font-family="monospace" font-weight="bold">RTA UPPAL (TELANGANA)</text>
+      
+      <text x="280" y="154" font-size="8.5" fill="#6ee7b7" font-weight="bold" letter-spacing="1">DOCUMENT STATUS</text>
+      <rect x="276" y="158" width="130" height="22" rx="4" fill="#064e3b" stroke="#059669" stroke-width="1"/>
+      <text x="341" y="173" font-size="10" fill="#a7f3d0" font-family="monospace" font-weight="bold" text-anchor="middle">REFERENCE DOC</text>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <rect x="20" y="335" width="600" height="45" rx="8" fill="#022c22" stroke="#047857"/>
+    <text x="36" y="362" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#34d399">DOCUMENT QUALITY: MEDIUM • VERIFIED STATE RECORD • PHOTO PRESENT</text>
+    <text x="585" y="362" font-family="monospace" font-size="11" font-weight="bold" fill="#6ee7b7" text-anchor="end">GOV VERIFIED</text>
+  </svg>

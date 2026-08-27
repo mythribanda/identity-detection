@@ -94,7 +94,7 @@ export interface CrossDocComparison {
 export interface NetworkNode {
   id: string;
   label: string;
-  type: 'IDENTITY' | 'PHONE' | 'ADDRESS' | 'BANK_ACCOUNT' | 'COMPANY';
+  type: 'IDENTITY' | 'PHONE' | 'ADDRESS' | 'BANK_ACCOUNT' | 'COMPANY' | 'DOCUMENT' | 'EVIDENCE' | 'AUTHORITY';
   isFlagged?: boolean;
   isPrimary?: boolean;
   details?: string;

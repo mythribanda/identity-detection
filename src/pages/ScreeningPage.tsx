@@ -260,96 +260,101 @@ export const ScreeningPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Upload Zone */}
-        <div
-          onClick={() => fileInputRef.current?.click()}
-          onDragOver={handleDragOver}
-          onDragLeave={handleDragLeave}
-          onDrop={handleDrop}
-          className={`relative border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-all ${
-            isDragging
-              ? 'border-blue-500 bg-blue-50/40 dark:bg-blue-950/30'
-              : 'border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 hover:border-blue-500 dark:hover:border-blue-400'
-          }`}
-        >
-          <input
-            type="file"
-            ref={fileInputRef}
-            onChange={handleFileInputChange}
-            accept="image/*,.pdf"
-            className="hidden"
-          />
-
-          {uploadedFile ? (
-            /* Uploaded Preview State */
-            <div className="relative flex flex-col items-center justify-center">
-              {/* Close / Remove button */}
+        {/* Document Upload & Actions Row */}
+        <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <input
+                type="file"
+                ref={fileInputRef}
+                onChange={handleFileInputChange}
+                accept="image/*,.pdf"
+                className="hidden"
+              />
               <button
                 type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setUploadedFile(null);
-                }}
-                className="absolute top-0 right-0 p-1.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-white transition-colors cursor-pointer shadow-md z-10"
-                title="Remove file"
+                onClick={() => fileInputRef.current?.click()}
+                className="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs rounded-xl flex items-center gap-2 border border-slate-700 shadow-sm transition-colors cursor-pointer"
               >
-                <X className="w-4 h-4" />
+                <Upload className="w-4 h-4 text-amber-400" />
+                <span>Upload Document</span>
               </button>
 
-              {/* Image Preview */}
-              <div className="relative max-w-sm w-full h-44 sm:h-52 rounded-lg overflow-hidden border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-900 flex items-center justify-center">
-                <img
-                  src={uploadedFile.url}
-                  alt="Document Preview"
-                  className="w-full h-full object-contain"
-                  onError={(e) => {
-                    e.currentTarget.src = '/uploads/fake_passport.png';
-                  }}
-                />
-                {uploadedFile.isDemo && (
-                  <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider shadow-sm z-10">
-                    Demo
-                  </span>
-                )}
+              <button
+                type="button"
+                onClick={handleRunScreening}
+                disabled={isProcessing}
+                className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl flex items-center gap-2 transition-colors shadow-md disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+              >
+                <Play className="w-4 h-4 fill-emerald-400 text-emerald-400" />
+                <span>{isProcessing ? 'Validating...' : 'Validate'}</span>
+              </button>
+            </div>
+
+            {uploadedFile && (
+              <div className="flex items-center gap-2 text-xs">
+                <span className="px-2.5 py-1 rounded-md bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 font-bold border border-emerald-300 dark:border-emerald-800">
+                  Ready for Validation
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setUploadedFile(null)}
+                  className="p-1 rounded hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-500 hover:text-rose-500 transition-colors"
+                  title="Remove document"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+            )}
+          </div>
+
+          {/* Document Preview Card if File is Selected */}
+          {uploadedFile ? (
+            <div className="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              <div className="flex items-center gap-3">
+                <div className="w-14 h-14 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-950 shrink-0 flex items-center justify-center">
+                  <img
+                    src={uploadedFile.url}
+                    alt="Document Thumbnail"
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                      e.currentTarget.src = '/uploads/fake_passport.png';
+                    }}
+                  />
+                </div>
+                <div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs font-bold text-slate-900 dark:text-slate-100">
+                      {uploadedFile.name}
+                    </span>
+                    {uploadedFile.isDemo && (
+                      <span className="px-1.5 py-0.5 rounded bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-300 text-[10px] font-bold uppercase">
+                        Synthetic Demo
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono mt-0.5">
+                    {uploadedFile.size} • Category: {docCategory} • Passport No: Z1234567
+                  </p>
+                </div>
               </div>
 
-              {/* Filename & size */}
-              <div className="mt-3 text-center">
-                <p className="text-xs font-bold text-slate-900 dark:text-slate-100">
-                  {uploadedFile.name}
-                </p>
-                <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono">
-                  {uploadedFile.size} • Click to replace file
-                </p>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => fileInputRef.current?.click()}
+                  className="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-semibold transition-colors cursor-pointer"
+                >
+                  Replace
+                </button>
               </div>
             </div>
           ) : (
-            /* Empty Dropzone State */
-            <div className="py-6 flex flex-col items-center justify-center">
-              <Upload className="w-10 h-10 text-blue-500 mb-3" />
-              <p className="text-sm font-medium text-slate-700 dark:text-slate-300">
-                Drag &amp; Drop Document Image here or{' '}
-                <span className="text-blue-500 underline font-semibold">Browse Files</span>
-              </p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                Supports JPG, PNG, WEBP, PDF up to 15MB
-              </p>
+            <div className="p-3 rounded-lg border border-dashed border-slate-300 dark:border-slate-700 text-center text-xs text-slate-500 dark:text-slate-400">
+              No document uploaded yet. Click &quot;Upload Document&quot; or select a demo sample to validate.
             </div>
           )}
         </div>
-
-        {/* Execute Button */}
-        <button
-          type="button"
-          onClick={handleRunScreening}
-          disabled={isProcessing}
-          className="w-full py-3.5 px-4 bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm tracking-wider uppercase rounded-lg flex items-center justify-center gap-2.5 transition-colors shadow-md disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
-        >
-          <Play className="w-5 h-5 fill-emerald-400 text-emerald-400" />
-          <span>
-            {isProcessing ? 'RUNNING MULTIMODAL AI SCREENING...' : 'EXECUTE MULTIMODAL AI SCREENING'}
-          </span>
-        </button>
       </section>
 
       {/* MIDDLE: 7-Step Horizontal Pipeline Strip */}

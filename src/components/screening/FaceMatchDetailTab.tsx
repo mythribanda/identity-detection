@@ -90,10 +90,15 @@ export const FaceMatchDetailTab: React.FC<FaceMatchDetailTabProps> = ({ data }) 
         {/* Card 1 — Field Verification Image 1 */}
         <div className="p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/90 space-y-4 shadow-sm">
           <div className="flex items-center justify-between">
-            <h5 className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <Camera className="w-4 h-4 text-emerald-500" />
-              Field Verification — Image 1
-            </h5>
+            <div>
+              <h5 className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                <Camera className="w-4 h-4 text-emerald-500" />
+                Field Verification — Image 1
+              </h5>
+              <span className="text-[10px] text-slate-500 dark:text-slate-400 font-mono">
+                WhatsApp Image 10.26.31 (Subject: Govind Raju B)
+              </span>
+            </div>
             <div>
               <input
                 type="file"
@@ -119,13 +124,12 @@ export const FaceMatchDetailTab: React.FC<FaceMatchDetailTabProps> = ({ data }) 
               alt="Field Verification — Image 1"
               className="w-full h-full object-cover"
               onError={(e) => {
-                // Fallback to demo portrait if file load fails
-                e.currentTarget.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&auto=format&fit=crop&q=80';
+                e.currentTarget.src = '/uploads/field_verification_1.png';
               }}
             />
             {image1.isDemo && (
               <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider shadow-sm">
-                Demo
+                Subject 1
               </span>
             )}
           </div>
@@ -133,21 +137,21 @@ export const FaceMatchDetailTab: React.FC<FaceMatchDetailTabProps> = ({ data }) 
           {/* Metrics Below Image 1 */}
           <div className="space-y-2 pt-1 border-t border-slate-100 dark:border-slate-800/80">
             <div className="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs">
-              <span className="text-slate-600 dark:text-slate-400 font-medium">Face Match:</span>
+              <span className="text-slate-600 dark:text-slate-400 font-medium">Match vs Telangana DL (Govind Raju B):</span>
               <div className="flex items-center gap-2">
-                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">91.4%</span>
+                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">94.8%</span>
                 <span className="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 font-bold text-[10px] uppercase">
-                  MATCH
+                  CONFIRMED MATCH
                 </span>
               </div>
             </div>
 
             <div className="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs">
-              <span className="text-slate-600 dark:text-slate-400 font-medium">Document Match:</span>
+              <span className="text-slate-600 dark:text-slate-400 font-medium">Match vs Passport (Mythri Raj Banda):</span>
               <div className="flex items-center gap-2">
-                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">88.7%</span>
-                <span className="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 font-bold text-[10px] uppercase">
-                  MATCH
+                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">11.2%</span>
+                <span className="px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300 border border-rose-300 dark:border-rose-700 font-bold text-[10px] uppercase">
+                  FAILED (CROSS-GENDER)
                 </span>
               </div>
             </div>
@@ -157,10 +161,15 @@ export const FaceMatchDetailTab: React.FC<FaceMatchDetailTabProps> = ({ data }) 
         {/* Card 2 — Field Verification Image 2 */}
         <div className="p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/90 space-y-4 shadow-sm">
           <div className="flex items-center justify-between">
-            <h5 className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <Camera className="w-4 h-4 text-amber-500" />
-              Field Verification — Image 2
-            </h5>
+            <div>
+              <h5 className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                <Camera className="w-4 h-4 text-emerald-500" />
+                Field Verification — Image 2
+              </h5>
+              <span className="text-[10px] text-slate-500 dark:text-slate-400 font-mono">
+                WhatsApp Image 10.26.28 (Subject: Mythri Raj Banda)
+              </span>
+            </div>
             <div>
               <input
                 type="file"
@@ -186,13 +195,12 @@ export const FaceMatchDetailTab: React.FC<FaceMatchDetailTabProps> = ({ data }) 
               alt="Field Verification — Image 2"
               className="w-full h-full object-cover"
               onError={(e) => {
-                // Fallback to secondary capture if file load fails
-                e.currentTarget.src = 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&auto=format&fit=crop&q=80';
+                e.currentTarget.src = '/uploads/field_verification_2.png';
               }}
             />
             {image2.isDemo && (
-              <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider shadow-sm">
-                Demo
+              <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-blue-600 text-white text-[10px] font-bold uppercase tracking-wider shadow-sm">
+                Subject 2
               </span>
             )}
           </div>
@@ -200,19 +208,19 @@ export const FaceMatchDetailTab: React.FC<FaceMatchDetailTabProps> = ({ data }) 
           {/* Metrics Below Image 2 */}
           <div className="space-y-2 pt-1 border-t border-slate-100 dark:border-slate-800/80">
             <div className="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs">
-              <span className="text-slate-600 dark:text-slate-400 font-medium">Face Match:</span>
+              <span className="text-slate-600 dark:text-slate-400 font-medium">Match vs Passport (Mythri Raj Banda):</span>
               <div className="flex items-center gap-2">
-                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">54.2%</span>
-                <span className="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700 font-bold text-[10px] uppercase">
-                  LOW CONFIDENCE
+                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">92.6%</span>
+                <span className="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 font-bold text-[10px] uppercase">
+                  MATCH (HOLDER)
                 </span>
               </div>
             </div>
 
             <div className="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-800 text-xs">
-              <span className="text-slate-600 dark:text-slate-400 font-medium">Document Match:</span>
+              <span className="text-slate-600 dark:text-slate-400 font-medium">Match vs Telangana DL (Govind Raju B):</span>
               <div className="flex items-center gap-2">
-                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">41.8%</span>
+                <span className="font-mono font-bold text-slate-900 dark:text-slate-100">8.4%</span>
                 <span className="px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300 border border-rose-300 dark:border-rose-700 font-bold text-[10px] uppercase">
                   MISMATCH
                 </span>

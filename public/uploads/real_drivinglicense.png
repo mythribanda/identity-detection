@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440">
+    <defs>
+      <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f8fafc"/>
+        <stop offset="50%" stop-color="#ffffff"/>
+        <stop offset="100%" stop-color="#f1f5f9"/>
+      </linearGradient>
+      <linearGradient id="headerGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#86efac"/>
+        <stop offset="50%" stop-color="#4ade80"/>
+        <stop offset="100%" stop-color="#22c55e"/>
+      </linearGradient>
+      <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+        <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.15"/>
+      </filter>
+    </defs>
+    
+    <!-- Outer Plastic Card Body -->
+    <rect x="10" y="10" width="680" height="420" rx="20" fill="url(#cardBg)" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+    
+    <!-- Ashoka Emblem Left -->
+    <g transform="translate(25, 25)">
+      <rect width="40" height="55" fill="none"/>
+      <circle cx="20" cy="20" r="12" fill="#64748b" opacity="0.2"/>
+      <path d="M12 28 L28 28 L25 45 L15 45 Z" fill="#475569"/>
+      <text x="20" y="54" font-family="sans-serif" font-size="6" fill="#64748b" text-anchor="middle">सत्यमेव जयते</text>
+    </g>
+
+    <!-- Top Green Header Bar -->
+    <rect x="75" y="24" width="595" height="42" rx="6" fill="url(#headerGreen)"/>
+    <text x="372" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">INDIAN UNION DRIVING LICENCE</text>
+    <text x="372" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="2">TELANGANA STATE</text>
+    
+    <!-- DL Red Number -->
+    <text x="165" y="98" font-family="system-ui, -apple-system, monospace" font-size="22" font-weight="900" fill="#dc2626" letter-spacing="1">1070701999</text>
+    
+    <!-- Smart Chip Left -->
+    <g transform="translate(40, 125)">
+      <rect width="105" height="80" rx="8" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+      <rect x="10" y="8" width="85" height="64" rx="4" fill="none" stroke="#b45309" stroke-width="2"/>
+      <line x1="52" y1="8" x2="52" y2="72" stroke="#b45309" stroke-width="2"/>
+      <line x1="10" y1="32" x2="52" y2="32" stroke="#b45309" stroke-width="1.5"/>
+      <line x1="10" y1="48" x2="52" y2="48" stroke="#b45309" stroke-width="1.5"/>
+      <line x1="52" y1="40" x2="95" y2="40" stroke="#b45309" stroke-width="1.5"/>
+    </g>
+
+    <!-- Miniature Ghost Portrait (Bottom Left) -->
+    <g transform="translate(38, 225)">
+      <rect width="90" height="105" rx="6" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+      <!-- Face shape -->
+      <circle cx="45" cy="42" r="20" fill="#78350f"/>
+      <path d="M22 95 C22 68 68 68 68 95 Z" fill="#1e3a8a"/>
+      <circle cx="45" cy="38" r="16" fill="#a16207"/>
+      <rect x="35" y="46" width="20" height="4" rx="2" fill="#1e293b"/>
+    </g>
+
+    <!-- State Watermark behind text -->
+    <g transform="translate(280, 110)" opacity="0.22">
+      <circle cx="75" cy="75" r="65" fill="none" stroke="#0284c7" stroke-width="3" stroke-dasharray="4,3"/>
+      <path d="M50 45 L100 45 L95 105 L55 105 Z" fill="none" stroke="#0369a1" stroke-width="2"/>
+      <text x="75" y="20" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0369a1" text-anchor="middle">GOVERNMENT OF TELANGANA</text>
+    </g>
+
+    <!-- Text Fields Data -->
+    <g transform="translate(165, 120)" font-family="system-ui, -apple-system, sans-serif" font-weight="800" fill="#1e293b">
+      <text x="0" y="0" font-size="14" letter-spacing="0.5">GOVIND RAJU B</text>
+      <text x="0" y="22" font-size="13" fill="#334155" letter-spacing="0.5">B NARSING RAO</text>
+      <text x="0" y="44" font-size="12" fill="#334155">FLAT NO 106</text>
+      <text x="0" y="64" font-size="12" fill="#334155">VANI NAGAR</text>
+      <text x="0" y="84" font-size="12" fill="#334155">HARSHA APTS MALKAJGIRI</text>
+      <text x="0" y="104" font-size="12" fill="#334155">MALKAJGIRI</text>
+      <text x="0" y="124" font-size="12" fill="#334155">MEDCHAL M-GIRI - 500047</text>
+    </g>
+
+    <!-- Primary Portrait Right -->
+    <g transform="translate(500, 95)">
+      <rect width="145" height="180" rx="8" fill="#0284c7" stroke="#cbd5e1" stroke-width="2"/>
+      <!-- Head / Hair -->
+      <path d="M40 50 C40 20 105 20 105 50 C105 85 40 85 40 50 Z" fill="#0f172a"/>
+      <circle cx="72" cy="65" r="32" fill="#854d0e"/>
+      <!-- Mustache & Eyes -->
+      <circle cx="60" cy="60" r="3.5" fill="#0f172a"/>
+      <circle cx="84" cy="60" r="3.5" fill="#0f172a"/>
+      <rect x="56" y="74" width="32" height="7" rx="3" fill="#0f172a"/>
+      <!-- Torso / Blue Shirt -->
+      <path d="M15 178 C15 110 130 110 130 178 Z" fill="#1e3a8a"/>
+      <path d="M62 120 L72 145 L82 120 Z" fill="#854d0e"/>
+    </g>
+
+    <!-- Color Auth Circles (Green & Blue) -->
+    <circle cx="485" cy="305" r="22" fill="#86efac" opacity="0.9"/>
+    <circle cx="545" cy="305" r="22" fill="#38bdf8" opacity="0.9"/>
+
+    <!-- Signature & Authority Row -->
+    <g transform="translate(160, 315)">
+      <!-- Cursive Signature -->
+      <path d="M10 25 Q35 5 55 28 T95 15 T130 30" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="10" y="46" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ef4444">Signature</text>
+      <text x="10" y="68" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Issued On: 16/10/2019</text>
+    </g>
+
+    <g transform="translate(440, 315)">
+      <!-- Officer Sign -->
+      <path d="M20 28 Q45 2 65 22 T105 12" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+      <text x="0" y="46" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ef4444">Licencing Authority</text>
+      <text x="0" y="68" font-family="sans-serif" font-size="14" font-weight="900" fill="#0f172a">RTA UPPAL</text>
+    </g>
+  </svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" width="320" height="400">
+    <defs>
+      <linearGradient id="f2bg" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#e2e8f0"/>
+        <stop offset="100%" stop-color="#cbd5e1"/>
+      </linearGradient>
+    </defs>
+    <rect width="320" height="400" fill="url(#f2bg)"/>
+    <!-- Head & Hair -->
+    <path d="M75 110 C75 35 245 35 245 110 C245 190 75 190 75 110 Z" fill="#1e1b4b"/>
+    <ellipse cx="160" cy="145" rx="65" ry="75" fill="#d7a378"/>
+    <!-- Eyes -->
+    <ellipse cx="132" cy="135" rx="11" ry="7" fill="#ffffff"/>
+    <circle cx="132" cy="135" r="5" fill="#1e293b"/>
+    <ellipse cx="188" cy="135" rx="11" ry="7" fill="#ffffff"/>
+    <circle cx="188" cy="135" r="5" fill="#1e293b"/>
+    <!-- Nose & Smile -->
+    <path d="M157 135 L153 158 L167 158 Z" fill="#b45309"/>
+    <path d="M138 180 Q160 196 182 180" stroke="#9a3412" stroke-width="3.5" fill="none"/>
+    <!-- Striped T-Shirt (Yellow & Blue) -->
+    <path d="M45 400 C45 250 275 250 275 400 Z" fill="#38bdf8"/>
+    <path d="M45 310 L275 310 L275 345 L45 345 Z" fill="#fde047"/>
+    <path d="M45 375 L275 375 L275 400 L45 400 Z" fill="#fde047"/>
+    <!-- Neckline -->
+    <path d="M130 250 Q160 280 190 250 Z" fill="#d7a378"/>
+    <path d="M125 250 Q160 285 195 250" stroke="#ffffff" stroke-width="4" fill="none"/>
+  </svg>

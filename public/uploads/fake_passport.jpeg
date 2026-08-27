@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660">
+    <defs>
+      <linearGradient id="passBg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#faf6ef"/>
+        <stop offset="50%" stop-color="#f3ede2"/>
+        <stop offset="100%" stop-color="#ebe3d5"/>
+      </linearGradient>
+      <pattern id="guilloche" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 0 20 Q 10 0 20 20 T 40 20" fill="none" stroke="#e2d7c5" stroke-width="1" opacity="0.6"/>
+        <path d="M 20 0 Q 30 20 40 0 T 60 0" fill="none" stroke="#d8ccb8" stroke-width="1" opacity="0.4"/>
+      </pattern>
+    </defs>
+
+    <!-- Outer Page -->
+    <rect width="1000" height="660" rx="16" fill="url(#passBg)" stroke="#a8a29e" stroke-width="1.5"/>
+    <rect width="1000" height="660" rx="16" fill="url(#guilloche)"/>
+    
+    <!-- Subtle Border Lines -->
+    <line x1="20" y1="75" x2="980" y2="75" stroke="#78716c" stroke-width="0.75"/>
+
+    <!-- Header -->
+    <text x="340" y="58" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#1c1917">भारत गणराज्य</text>
+    <text x="480" y="58" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#1c1917" letter-spacing="2">REPUBLIC OF INDIA</text>
+
+    <!-- Left Header Tag -->
+    <text x="165" y="145" font-family="sans-serif" font-size="15" font-weight="600" fill="#292524" text-anchor="middle">पासपोर्ट</text>
+    <text x="165" y="172" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1c1917" text-anchor="middle" letter-spacing="1.5">PASSPORT</text>
+
+    <!-- Photo Left (Mythri Raj Banda in floral shirt) -->
+    <g transform="translate(45, 210)">
+      <rect width="225" height="300" rx="4" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1"/>
+      <!-- Head / Hair tied back -->
+      <path d="M 40 85 C 35 15 185 15 185 85 C 185 145 40 145 40 85 Z" fill="#1c1917"/>
+      <!-- Face -->
+      <ellipse cx="112" cy="105" rx="48" ry="58" fill="#d7a378"/>
+      <!-- Forehead Bindi -->
+      <circle cx="112" cy="80" r="2" fill="#881337"/>
+      <!-- Eyes & Smile -->
+      <ellipse cx="92" cy="95" rx="6" ry="3" fill="#1c1917"/>
+      <ellipse cx="132" cy="95" rx="6" ry="3" fill="#1c1917"/>
+      <path d="M 95 130 Q 112 142 129 130" fill="none" stroke="#78350f" stroke-width="2.5"/>
+      <!-- Torso Floral patterned black/white shirt -->
+      <path d="M 10 300 C 10 185 215 185 215 300 Z" fill="#1e293b"/>
+      <!-- Floral spots -->
+      <circle cx="40" cy="220" r="5" fill="#ffffff" opacity="0.85"/>
+      <circle cx="80" cy="240" r="6" fill="#ffffff" opacity="0.85"/>
+      <circle cx="140" cy="230" r="5" fill="#ffffff" opacity="0.85"/>
+      <circle cx="180" cy="250" r="6" fill="#ffffff" opacity="0.85"/>
+      <circle cx="110" cy="270" r="7" fill="#ffffff" opacity="0.85"/>
+      <circle cx="60" cy="280" r="5" fill="#ffffff" opacity="0.85"/>
+      <circle cx="160" cy="285" r="5" fill="#ffffff" opacity="0.85"/>
+    </g>
+
+    <!-- Cursive Signature Under Photo -->
+    <text x="157" y="540" font-family="'Brush Script MT', cursive, sans-serif" font-size="24" fill="#1e293b" text-anchor="middle">Mythri Raj Banda</text>
+    <text x="157" y="565" font-family="sans-serif" font-size="10" fill="#57534e" text-anchor="middle">धारक के हस्ताक्षर / Holder's Signature</text>
+
+    <!-- Ashoka Pillar Watermark Center -->
+    <g transform="translate(540, 270)" opacity="0.18">
+      <circle cx="70" cy="70" r="65" fill="none" stroke="#0284c7" stroke-width="2"/>
+      <text x="70" y="150" font-size="12" font-weight="bold" fill="#0369a1" text-anchor="middle">सत्यमेव जयते</text>
+    </g>
+
+    <!-- Ghost Blue Hologram Portrait Right -->
+    <g transform="translate(675, 235)" opacity="0.65">
+      <ellipse cx="90" cy="110" rx="65" ry="78" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="3,2"/>
+      <ellipse cx="90" cy="105" rx="48" ry="58" fill="#38bdf8" opacity="0.3"/>
+      <path d="M 20 250 C 20 165 160 165 160 250 Z" fill="#0284c7" opacity="0.4"/>
+    </g>
+
+    <!-- Fields Section Grid -->
+    <g transform="translate(325, 125)" font-family="system-ui, sans-serif">
+      <!-- Row 1 -->
+      <text x="0" y="18" font-size="11" fill="#44403c">टाइप / Type</text>
+      <text x="0" y="46" font-size="19" font-weight="bold" fill="#0c0a09">P</text>
+      
+      <text x="165" y="18" font-size="11" fill="#44403c">राष्ट्र कोड / Country Code</text>
+      <text x="165" y="46" font-size="19" font-weight="bold" fill="#0c0a09">IND</text>
+
+      <text x="445" y="18" font-size="11" fill="#44403c">पासपोर्ट नं. / Passport No.</text>
+      <text x="445" y="46" font-size="21" font-family="monospace" font-weight="bold" fill="#0c0a09" letter-spacing="1">Z1234567</text>
+
+      <!-- Row 2: Surname -->
+      <text x="0" y="80" font-size="11" fill="#44403c">उपनाम / Surname</text>
+      <text x="0" y="108" font-size="19" font-weight="bold" fill="#0c0a09" letter-spacing="1">BANDA</text>
+
+      <!-- Row 3: Given Name -->
+      <text x="0" y="142" font-size="11" fill="#44403c">दिया गया नाम / Given Name(s)</text>
+      <text x="0" y="170" font-size="19" font-weight="bold" fill="#0c0a09" letter-spacing="1">MYTHRI RAJ</text>
+
+      <!-- Row 4: Nationality & Sex & DOB -->
+      <text x="0" y="204" font-size="11" fill="#44403c">राष्ट्रीयता / Nationality</text>
+      <text x="0" y="232" font-size="17" font-weight="bold" fill="#0c0a09">INDIAN</text>
+
+      <text x="190" y="204" font-size="11" fill="#44403c">लिंग / Sex</text>
+      <text x="190" y="232" font-size="17" font-weight="bold" fill="#0c0a09">F</text>
+
+      <!-- TAMPERED DOB (Distinct heavier font weight) -->
+      <text x="350" y="204" font-size="11" fill="#44403c">जन्म तिथि / Date of Birth</text>
+      <text x="350" y="234" font-size="20" font-family="monospace" font-weight="900" fill="#09090b" letter-spacing="0.5">05/06/2005</text>
+
+      <!-- Row 5: Place of Birth -->
+      <text x="0" y="266" font-size="11" fill="#44403c">जन्म स्थान / Place of Birth</text>
+      <text x="0" y="294" font-size="16" font-weight="bold" fill="#0c0a09">HYDERABAD, TELANGANA</text>
+
+      <!-- Row 6: Place of Issue -->
+      <text x="0" y="328" font-size="11" fill="#44403c">जारी करने का स्थान / Place of Issue</text>
+      <text x="0" y="356" font-size="16" font-weight="bold" fill="#0c0a09">HYDERABAD</text>
+
+      <!-- Row 7: Issue Date & Expiry Date -->
+      <text x="0" y="390" font-size="11" fill="#44403c">जारी करने की तिथि / Date of Issue</text>
+      <text x="0" y="418" font-size="17" font-weight="bold" fill="#0c0a09">20/05/2024</text>
+
+      <text x="235" y="390" font-size="11" fill="#44403c">समाप्ति की तिथि / Date of Expiry</text>
+      <text x="235" y="418" font-size="17" font-weight="bold" fill="#0c0a09">19/05/2034</text>
+    </g>
+
+    <!-- MRZ Bottom Strip -->
+    <line x1="0" y1="575" x2="1000" y2="575" stroke="#a8a29e" stroke-width="1"/>
+    <g transform="translate(55, 608)" font-family="monospace" font-size="19" font-weight="700" fill="#1c1917" letter-spacing="5">
+      <text x="0" y="0">P&lt;INDBANDA&lt;&lt;MYTHRI&lt;RAJ&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
+      <text x="0" y="30">Z1234567&lt;9IND0506050F3405196&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;8</text>
+    </g>
+  </svg>
