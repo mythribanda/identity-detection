@@ -1,0 +1,8 @@
+{
+  "name": "Copy of NEXA - AI Fake Identity \u0026 Document Screening System",
+  "description": "AI-Based Fake Identity \u0026 Document Screening System for Ministry of Home Affairs / SSB (SIH Problem Statement 26188)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
